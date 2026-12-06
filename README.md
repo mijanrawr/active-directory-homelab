@@ -15,16 +15,7 @@ An evidence-led Windows infrastructure and identity administration project built
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    R[Home network / router] --> H[ThinkCentre M920s - Proxmox VE]
-    H --> B[Virtual bridge vmbr0]
-    B --> D[DC01 - Windows Server 2025]
-    B --> C[CLIENT01 - Windows 11]
-    C -->|DNS, domain sign-in, policy, SMB| D
-    D --> A[AD DS and DNS]
-    D --> S[Departmental shares]
-```
+![Homelab network architecture: home router, Proxmox host and bridge, Windows Server domain controller and Windows 11 client](assets/diagrams/network-architecture.svg)
 
 The VMs use a shared bridge on the home network. This is not a claim of network isolation or production resilience. See [architecture and design decisions](docs/architecture.md).
 

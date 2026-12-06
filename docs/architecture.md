@@ -17,34 +17,13 @@ Actual network addresses, MAC addresses and router management details have been 
 
 ## Logical directory
 
-```mermaid
-flowchart TD
-    Domain[Lab domain] --> U[LAB-Users]
-    Domain --> G[LAB-Groups]
-    Domain --> C[LAB-Computers]
-    Domain --> S[LAB-Servers]
-    U --> IT[IT]
-    U --> HR[HR]
-    U --> F[Finance]
-    G --> RG[Department security groups]
-    G --> HD[Help-desk role group]
-    C --> WOU[Workstations]
-    WOU --> W[CLIENT01]
-    HD -. Scoped delegation .-> HR
-```
+![Logical directory: lab domain with user, group, computer and server OUs; departmental users, role groups and workstation; scoped HR delegation pending validation](../assets/diagrams/logical-directory.svg)
 
 The diagram is a simplified logical view of recorded OUs; built-in containers and administrative objects are omitted. The help-desk delegation is configured but not yet functionally validated.
 
 ## Access model
 
-```mermaid
-flowchart LR
-    User[Department test user] --> Group[Department security group]
-    Group --> Mapping[Group Policy drive mapping]
-    Group --> ACL[Share and NTFS permissions]
-    Mapping --> Explorer[Mapped drive visibility]
-    ACL --> Decision[Actual file access decision]
-```
+![Access model: department group membership determines targeted drive mapping and effective share and NTFS permissions independently](../assets/diagrams/access-model.svg)
 
 Grouping users by department simplifies access administration. OU linkage scopes policies; group membership targets preferences and permissions. These mechanisms have distinct jobs. The DC hosts file shares in this resource-constrained lab; a dedicated file server would be preferable in production.
 

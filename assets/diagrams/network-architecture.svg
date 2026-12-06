@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-labelledby="title desc">
+  <title id="title">Homelab network architecture</title>
+  <desc id="desc">A home router connects to the Proxmox host's vmbr0 bridge. DC01 and CLIENT01 are both on the bridge. The Windows client uses the controller for DNS, domain sign-in, policy and file shares.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#426183"/></marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="468" rx="18" fill="#f6f9fc" stroke="#c9d5e4" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#162f50">
+    <text x="30" y="34" font-size="15" font-weight="700" letter-spacing="1.5">HOMELAB NETWORK</text>
+    <rect x="255" y="49" width="290" height="54" rx="10" fill="#fff" stroke="#9aafc6" stroke-width="1.5"/>
+    <text x="400" y="73" text-anchor="middle" font-size="19" font-weight="700">Home network / router</text>
+    <text x="400" y="91" text-anchor="middle" font-size="14" fill="#426183">Physical Ethernet</text>
+    <rect x="30" y="126" width="740" height="315" rx="14" fill="#e7eef7" stroke="#99b0cb" stroke-width="1.5"/>
+    <text x="51" y="153" font-size="14" fill="#426183" font-weight="700" letter-spacing="1">PHYSICAL HOST</text>
+    <text x="51" y="180" font-size="23" font-weight="700">ThinkCentre M920s</text>
+    <text x="749" y="179" text-anchor="end" font-size="19" font-weight="700">Proxmox VE</text>
+    <path d="M400 103V194" stroke="#426183" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+    <rect x="235" y="198" width="330" height="47" rx="8" fill="#24496f"/>
+    <text x="400" y="227" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">Virtual bridge · vmbr0</text>
+    <path d="M400 245V266H205V282" stroke="#426183" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M400 266H595V282" stroke="#426183" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+    <rect x="51" y="285" width="308" height="118" rx="10" fill="#fff" stroke="#9aafc6" stroke-width="1.5"/>
+    <text x="205" y="313" text-anchor="middle" font-size="21" font-weight="700">DC01</text>
+    <text x="205" y="335" text-anchor="middle" font-size="16">Windows Server 2025</text>
+    <text x="205" y="361" text-anchor="middle" font-size="15" fill="#426183">AD DS · DNS</text>
+    <text x="205" y="382" text-anchor="middle" font-size="15" fill="#426183">Departmental shares</text>
+    <rect x="441" y="285" width="308" height="118" rx="10" fill="#fff" stroke="#9aafc6" stroke-width="1.5"/>
+    <text x="595" y="313" text-anchor="middle" font-size="21" font-weight="700">CLIENT01</text>
+    <text x="595" y="335" text-anchor="middle" font-size="16">Windows 11</text>
+    <text x="595" y="361" text-anchor="middle" font-size="15" fill="#426183">Domain-joined workstation</text>
+    <path d="M441 344H365" stroke="#426183" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+    <text x="400" y="423" text-anchor="middle" font-size="15" fill="#426183">Client uses DC01 for DNS, domain sign-in, Group Policy and SMB.</text>
+  </g>
+</svg>

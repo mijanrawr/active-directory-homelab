@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" role="img" aria-labelledby="title desc">
+  <title id="title">Department access model</title>
+  <desc id="desc">Department security group membership determines targeted Group Policy drive mappings, and share and NTFS permissions separately determine whether access is permitted.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#426183"/></marker></defs>
+  <rect x="1" y="1" width="798" height="348" rx="18" fill="#f6f9fc" stroke="#c9d5e4" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#162f50" text-anchor="middle">
+    <text x="30" y="34" text-anchor="start" font-size="15" font-weight="700" letter-spacing="1.5">DEPARTMENT ACCESS MODEL</text>
+    <rect x="250" y="48" width="300" height="42" rx="8" fill="#fff" stroke="#9aafc6" stroke-width="1.5"/>
+    <text x="400" y="75" font-size="18" font-weight="700">Department test user</text>
+    <path d="M400 90V105" stroke="#426183" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="250" y="108" width="300" height="43" rx="8" fill="#24496f"/>
+    <text x="400" y="135" font-size="18" font-weight="700" fill="#fff">Department security group</text>
+    <path d="M400 151V171H205V188" fill="none" stroke="#426183" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M400 171H595V188" fill="none" stroke="#426183" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="35" y="191" width="340" height="125" rx="10" fill="#e7eef7" stroke="#99b0cb" stroke-width="1.5"/>
+    <rect x="425" y="191" width="340" height="125" rx="10" fill="#e6f1eb" stroke="#85ad9a" stroke-width="1.5"/>
+    <text x="205" y="216" font-size="14" font-weight="700" letter-spacing="1" fill="#426183">PRESENTATION</text>
+    <text x="205" y="247" font-size="19" font-weight="700">Group Policy drive mapping</text>
+    <text x="205" y="279" font-size="16">Mapped drive visibility</text>
+    <text x="595" y="216" font-size="14" font-weight="700" letter-spacing="1" fill="#347456">AUTHORIZATION</text>
+    <text x="595" y="247" font-size="19" font-weight="700">Share and NTFS permissions</text>
+    <text x="595" y="279" font-size="16">Actual file access decision</text>
+  </g>
+</svg>

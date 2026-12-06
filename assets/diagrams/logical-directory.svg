@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="415" viewBox="0 0 800 415" role="img" aria-labelledby="title desc">
+  <title id="title">Logical Active Directory organization</title>
+  <desc id="desc">Four organizational units descend from the domain. Users include IT, HR and Finance. Groups include department security groups and a help-desk role group configured for scoped HR delegation. Computers includes Workstations and CLIENT01.</desc>
+  <rect x="1" y="1" width="798" height="413" rx="18" fill="#f6f9fc" stroke="#c9d5e4" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#162f50" text-anchor="middle">
+    <text x="30" y="35" text-anchor="start" font-size="15" font-weight="700" letter-spacing="1.5">LOGICAL DIRECTORY</text>
+    <rect x="300" y="52" width="200" height="49" rx="8" fill="#24496f"/>
+    <text x="400" y="82" fill="#fff" font-size="20" font-weight="700">Lab domain</text>
+    <path d="M400 101V121H113V141 M400 121H304V141 M400 121H495V141 M400 121H686V141" fill="none" stroke="#426183" stroke-width="2.5"/>
+    <g fill="#e7eef7" stroke="#99b0cb" stroke-width="1.5">
+      <rect x="25" y="142" width="176" height="42" rx="8"/><rect x="216" y="142" width="176" height="42" rx="8"/><rect x="407" y="142" width="176" height="42" rx="8"/><rect x="598" y="142" width="176" height="42" rx="8"/>
+    </g>
+    <g font-size="17" font-weight="700">
+      <text x="113" y="169">LAB-Users</text><text x="304" y="169">LAB-Groups</text><text x="495" y="169">LAB-Computers</text><text x="686" y="169">LAB-Servers</text>
+    </g>
+    <g fill="#fff" stroke="#9aafc6" stroke-width="1.5">
+      <rect x="25" y="202" width="176" height="117" rx="8"/><rect x="216" y="202" width="176" height="117" rx="8"/><rect x="407" y="202" width="176" height="117" rx="8"/>
+    </g>
+    <path d="M113 184V202 M304 184V202 M495 184V202" fill="none" stroke="#426183" stroke-width="2.5"/>
+    <g font-size="16">
+      <text x="113" y="229">IT</text><text x="113" y="263" font-weight="700">HR</text><text x="113" y="297">Finance</text>
+      <text x="304" y="224">Department</text><text x="304" y="244">security groups</text><text x="304" y="285" font-weight="700">Help-desk role</text><text x="304" y="304" font-weight="700">group</text>
+      <text x="495" y="235" font-weight="700">Workstations</text><path d="M495 248V265" stroke="#426183" stroke-width="2"/><text x="495" y="291">CLIENT01</text>
+    </g>
+    <path d="M304 319V342H113V320" stroke="#b56a21" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+    <rect x="25" y="365" width="750" height="31" rx="7" fill="#fcebd7"/>
+    <text x="400" y="386" font-size="15" fill="#824b17" font-weight="700">HR-scoped help-desk delegation configured; functional validation pending.</text>
+  </g>
+</svg>
