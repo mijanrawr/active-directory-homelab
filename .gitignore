@@ -1,0 +1,27 @@
+# Never commit the source vault or raw evidence
+.obsidian/
+vault/
+raw/
+private/
+notes-private/
+*.zip
+*.7z
+*.tar
+*.iso
+*.vhd
+*.vhdx
+*.vmdk
+*.qcow2
+*.ova
+*.pfx
+*.pem
+*.key
+*.kdbx
+.env
+.env.*
+*credentials*
+*secrets*
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
